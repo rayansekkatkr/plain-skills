@@ -1,0 +1,11 @@
+{
+  "name": "three-lights",
+  "displayName": "Three Lights",
+  "version": "0.4.0",
+  "description": "Ten skills that teach an AI to ask, explain and warn, for people who don't code.",
+  "author": { "name": "Rayan Sekkat", "url": "https://github.com/rayansekkatkr" },
+  "homepage": "https://github.com/rayansekkatkr/three-lights",
+  "repository": "https://github.com/rayansekkatkr/three-lights",
+  "license": "MIT",
+  "keywords": ["beginners", "no-code", "vibe-coding", "skills"]
+}
