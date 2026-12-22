@@ -116,7 +116,7 @@ A page can say "Thank you!" when the message is lost. The [practice site](demo/R
 
 **Is it free?** Yes. The tool you use them in may have its own price.
 
-**Do the skills send my project somewhere?** No. They are text files with no program inside. `project-tour` can suggest [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap), and `tidy-up` can suggest [jscpd](https://www.npmjs.com/package/jscpd) and [knip](https://www.npmjs.com/package/knip). These free tools are downloaded from npm and read your project on your own computer. Your AI tells you before it uses one.
+**Do the skills send my project somewhere?** Not to me, and never without your yes. They are text files with no program inside. Some steps use an outside service: a private copy on GitHub, a speed test by Google. Your AI asks you first, and the [privacy page](plugin/PRIVACY.md) lists them all. `project-tour` can suggest [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap), and `tidy-up` can suggest [jscpd](https://www.npmjs.com/package/jscpd) and [knip](https://www.npmjs.com/package/knip). These free tools are downloaded from npm and read your project on your own computer. Your AI tells you before it uses one.
 
 **Do you know who uses them?** No. There is no tracker in the skills. I only see totals, like how many times a file was downloaded from GitHub or how many people added the plugin.
 

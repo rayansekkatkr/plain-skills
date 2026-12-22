@@ -29,7 +29,7 @@ One does not prove the next. "Thank you" proves only the first. Some projects ha
 ## 3. Prepare a safe test
 
 - **Invent a request nobody can confuse with a real one:** name `TEST-4821`, message "This is a test, please ignore". Use a new number each time.
-- **Use the person's own email address**, never a customer's.
+- **Use the person's own email address**, never a customer's. Ask which one, say that the test will be saved on their site, and wait for their answer before you send anything.
 - **Prefer the preview version** of the site. If only the public one exists, the test sends a real message to whoever receives them. Say who, and wait for a clear yes.
 - 🔴 **Never test a real payment.** Use the payment service's test mode, or write "not checked".
 - Test only a site that belongs to the person, or that they are in charge of.
