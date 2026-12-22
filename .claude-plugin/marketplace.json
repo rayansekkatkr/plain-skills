@@ -1,11 +1,11 @@
 {
-  "name": "plain-skills",
+  "name": "three-lights",
   "description": "AI skills for people who don't code.",
   "owner": { "name": "Rayan Sekkat" },
   "plugins": [
     {
-      "name": "plain-skills",
-      "source": "./",
+      "name": "three-lights",
+      "source": "./plugin",
       "description": "Ten skills that teach an AI to ask, explain and warn, for people who don't code."
     }
   ]

@@ -1,10 +1,10 @@
-![plain skills : des skills IA pour ceux qui ne codent pas](docs/images/banner-fr.png)
+![Three Lights, construis avec l'IA et comprends chaque étape](docs/images/banner-fr.png)
 
 <p align="center"><a href="README.md">English</a> · <b>Français</b></p>
 
 Tu dis à une IA ce que tu veux, et elle le construit. Mais qu'a-t-elle changé ? Est-ce que c'est sûr ? Peux-tu revenir en arrière ?
 
-**Ces dix skills apprennent à ton IA à poser les bonnes questions, à expliquer ce qu'elle fait et à te prévenir avant tout ce qui est risqué.** Pas besoin de savoir coder. Tu continues à lui parler comme d'habitude.
+**Three Lights, ce sont dix skills IA pour ceux qui ne codent pas.** Ils apprennent à ton IA à poser les bonnes questions, à expliquer ce qu'elle fait et à te prévenir avant tout ce qui est risqué. Pas besoin de savoir coder. Tu continues à lui parler comme d'habitude.
 
 ![Sans les skills, l'IA répond avec des mots techniques. Avec eux, elle dit ce qu'elle fait, quoi vérifier et ce qui est risqué.](docs/images/before-after-fr.png)
 
@@ -14,30 +14,30 @@ Tu dis à une IA ce que tu veux, et elle le construit. Mais qu'a-t-elle changé�
 
 | Tu veux… | Skill | Dis par exemple |
 |---|---|---|
-| Expliquer ton idée sans rien oublier | [`clear-request`](skills/clear-request/SKILL.md) | « Ajoute une page de réservation à mon site » |
-| Partir sur un projet bien rangé | [`start-project`](skills/start-project/SKILL.md) | « Je veux une app pour ma boulangerie » |
-| Comprendre ce que fait l'IA | [`plain-steps`](skills/plain-steps/SKILL.md) | « Je débute, explique-moi au fur et à mesure » |
+| Expliquer ton idée sans rien oublier | [`clear-request`](plugin/skills/clear-request/SKILL.md) | « Ajoute une page de réservation à mon site » |
+| Partir sur un projet bien rangé | [`start-project`](plugin/skills/start-project/SKILL.md) | « Je veux une app pour ma boulangerie » |
+| Comprendre ce que fait l'IA | [`plain-steps`](plugin/skills/plain-steps/SKILL.md) | « Je débute, explique-moi au fur et à mesure » |
 
 ### 🔨 Je construis
 
 | Tu veux… | Skill | Dis par exemple |
 |---|---|---|
-| Sauvegarder, et revenir en arrière si ça casse | [`save-point`](skills/save-point/SKILL.md) | « Reviens à quand ça marchait » |
-| Sortir d'un bug qui revient sans cesse | [`unstuck`](skills/unstuck/SKILL.md) | « Ça ne marche toujours pas ! » |
-| Être sûr que ça marche vraiment, pas seulement à l'écran | [`check-it-works`](skills/check-it-works/SKILL.md) | « Est-ce que je reçois vraiment les messages de mon formulaire ? » |
-| Savoir si tu peux mettre en ligne | [`ready-to-launch`](skills/ready-to-launch/SKILL.md) | « Est-ce que je peux partager mon app sans risque ? » |
+| Sauvegarder, et revenir en arrière si ça casse | [`save-point`](plugin/skills/save-point/SKILL.md) | « Reviens à quand ça marchait » |
+| Sortir d'un bug qui revient sans cesse | [`unstuck`](plugin/skills/unstuck/SKILL.md) | « Ça ne marche toujours pas ! » |
+| Être sûr que ça marche vraiment, pas seulement à l'écran | [`check-it-works`](plugin/skills/check-it-works/SKILL.md) | « Est-ce que je reçois vraiment les messages de mon formulaire ? » |
+| Savoir si tu peux mettre en ligne | [`ready-to-launch`](plugin/skills/ready-to-launch/SKILL.md) | « Est-ce que je peux partager mon app sans risque ? » |
 
 ### 🧹 J'ai déjà un projet
 
 | Tu veux… | Skill | Dis par exemple |
 |---|---|---|
-| Comprendre comment ton app est faite | [`project-tour`](skills/project-tour/SKILL.md) | « Fais-moi visiter mon projet » |
-| La ranger sans la casser | [`tidy-up`](skills/tidy-up/SKILL.md) | « Chaque changement casse autre chose » |
-| La rendre plus rapide | [`speed-up`](skills/speed-up/SKILL.md) | « Mon site est lent » |
+| Comprendre comment ton app est faite | [`project-tour`](plugin/skills/project-tour/SKILL.md) | « Fais-moi visiter mon projet » |
+| La ranger sans la casser | [`tidy-up`](plugin/skills/tidy-up/SKILL.md) | « Chaque changement casse autre chose » |
+| La rendre plus rapide | [`speed-up`](plugin/skills/speed-up/SKILL.md) | « Mon site est lent » |
 
 **Tu hésites ? Commence par trois :** `clear-request`, `plain-steps` et `save-point`.
 
-## Trois couleurs pour savoir où tu en es
+## Les trois couleurs
 
 🟢 **Facile à annuler.** L'IA avance.
 
@@ -57,7 +57,7 @@ Un skill est un petit fichier de texte que ton IA lit avant de travailler. Chois
 3. Colle le lien du skill que tu veux. Par exemple :
 
 ```
-https://github.com/rayansekkatkr/plain-skills/tree/main/skills/clear-request
+https://github.com/rayansekkatkr/three-lights/tree/main/plugin/skills/clear-request
 ```
 
 Pour un autre skill, remplace `clear-request` à la fin par son nom.
@@ -70,14 +70,14 @@ Pour un autre skill, remplace `clear-request` à la fin par son nom.
 2. Colle ce lien, puis choisis les skills que tu veux :
 
 ```
-https://github.com/rayansekkatkr/plain-skills
+https://github.com/rayansekkatkr/three-lights
 ```
 </details>
 
 <details>
 <summary><b>Claude (application ou site web)</b></summary>
 
-1. Télécharge les skills que tu veux : [clear-request](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/clear-request.zip) · [start-project](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/start-project.zip) · [plain-steps](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/plain-steps.zip) · [save-point](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/save-point.zip) · [unstuck](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/unstuck.zip) · [check-it-works](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/check-it-works.zip) · [ready-to-launch](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/ready-to-launch.zip) · [project-tour](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/project-tour.zip) · [tidy-up](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/tidy-up.zip) · [speed-up](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/speed-up.zip)
+1. Télécharge les skills que tu veux : [clear-request](https://github.com/rayansekkatkr/three-lights/releases/latest/download/clear-request.zip) · [start-project](https://github.com/rayansekkatkr/three-lights/releases/latest/download/start-project.zip) · [plain-steps](https://github.com/rayansekkatkr/three-lights/releases/latest/download/plain-steps.zip) · [save-point](https://github.com/rayansekkatkr/three-lights/releases/latest/download/save-point.zip) · [unstuck](https://github.com/rayansekkatkr/three-lights/releases/latest/download/unstuck.zip) · [check-it-works](https://github.com/rayansekkatkr/three-lights/releases/latest/download/check-it-works.zip) · [ready-to-launch](https://github.com/rayansekkatkr/three-lights/releases/latest/download/ready-to-launch.zip) · [project-tour](https://github.com/rayansekkatkr/three-lights/releases/latest/download/project-tour.zip) · [tidy-up](https://github.com/rayansekkatkr/three-lights/releases/latest/download/tidy-up.zip) · [speed-up](https://github.com/rayansekkatkr/three-lights/releases/latest/download/speed-up.zip)
 2. Dans **Settings > Capabilities** (Paramètres), vérifie que l'exécution de code et la création de fichiers sont activées.
 3. Ouvre **Customize > Skills**, appuie sur **+**, puis **Create skill** et **Upload a skill**.
 4. Choisis le fichier téléchargé, sans l'ouvrir. Recommence pour chaque skill.
@@ -91,8 +91,8 @@ Le nom des menus peut changer un peu d'une version à l'autre.
 Colle ces deux lignes dans ton terminal. Tu obtiens les dix skills :
 
 ```bash
-claude plugin marketplace add rayansekkatkr/plain-skills
-claude plugin install plain-skills@plain-skills
+claude plugin marketplace add rayansekkatkr/three-lights
+claude plugin install three-lights@three-lights
 ```
 </details>
 
@@ -102,7 +102,7 @@ claude plugin install plain-skills@plain-skills
 Avec [Node.js](https://nodejs.org) installé, colle ceci dans ton terminal et réponds aux questions :
 
 ```bash
-npx skills@1.12.2 add rayansekkatkr/plain-skills
+npx skills@1.12.2 add rayansekkatkr/three-lights
 ```
 </details>
 
@@ -128,6 +128,6 @@ Une page peut dire « Merci ! » alors que le message est perdu. Le [site d'e
 
 ## C'est une première version
 
-Les commandes contenues dans les skills ont été testées. Il leur manque maintenant des utilisateurs. Si quelque chose n'est pas clair, ou si ton IA n'a pas suivi un skill, [dis-le-moi ici](https://github.com/rayansekkatkr/plain-skills/issues). « Je n'ai pas compris cette phrase » est un message très utile.
+Les commandes contenues dans les skills ont été testées. Il leur manque maintenant des utilisateurs. Si quelque chose n'est pas clair, ou si ton IA n'a pas suivi un skill, [dis-le-moi ici](https://github.com/rayansekkatkr/three-lights/issues). « Je n'ai pas compris cette phrase » est un message très utile.
 
 Fait par [Rayan Sekkat](https://github.com/rayansekkatkr), qui fait aussi [wiredmap](https://github.com/rayansekkatkr/wiredmap), une carte de ton app. Libre d'utilisation et de modification, sous [licence MIT](LICENSE).

@@ -35,12 +35,7 @@ Most often changed files:
 git log --since="3 months ago" --name-only --format= | grep -v '^$' | sort | uniq -c | sort -rn | head -15
 ```
 
-For a JavaScript or TypeScript project, these two tools give leads. They download from npm, so say it first:
-
-```bash
-npx -y jscpd@5.4.4 .    # repeated code
-npx -y knip@6.57.0      # files and packages that seem unused
-```
+For a JavaScript or TypeScript project, two separate free tools give leads: [jscpd](https://www.npmjs.com/package/jscpd) for repeated code, and [knip](https://www.npmjs.com/package/knip) for files and packages that seem unused. Say that they have to be downloaded, wait for a yes, and follow the instructions on their pages. If the person prefers not to, read the longest and most changed files yourself.
 
 "Seems unused" is not "unused": a test file, or a page loaded in an unusual way, can appear in the list. Check before you remove.
 
