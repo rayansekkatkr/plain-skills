@@ -116,7 +116,7 @@ Une page peut dire « Merci ! » alors que le message est perdu. Le [site d'e
 
 **C'est gratuit ?** Oui. L'outil dans lequel tu les utilises peut avoir son propre prix.
 
-**Est-ce que les skills envoient mon projet quelque part ?** Non. Ce sont des fichiers de texte, sans programme à l'intérieur. `project-tour` peut proposer [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap), et `tidy-up` peut proposer [jscpd](https://www.npmjs.com/package/jscpd) et [knip](https://www.npmjs.com/package/knip). Ces outils gratuits se téléchargent depuis npm et lisent ton projet sur ton propre ordinateur. Ton IA te prévient avant de s'en servir.
+**Est-ce que les skills envoient mon projet quelque part ?** Pas à moi, et jamais sans ton accord. Ce sont des fichiers de texte, sans programme à l'intérieur. Certaines étapes passent par un service extérieur : une copie privée sur GitHub, un test de vitesse de Google. Ton IA te demande d'abord, et la [page de confidentialité](plugin/PRIVACY.md) (en anglais) les liste tous. `project-tour` peut proposer [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap), et `tidy-up` peut proposer [jscpd](https://www.npmjs.com/package/jscpd) et [knip](https://www.npmjs.com/package/knip). Ces outils gratuits se téléchargent depuis npm et lisent ton projet sur ton propre ordinateur. Ton IA te prévient avant de s'en servir.
 
 **Est-ce que tu sais qui les utilise ?** Non. Il n'y a aucun traqueur dans les skills. Je vois seulement des totaux, comme le nombre de fois où un fichier a été téléchargé sur GitHub ou le nombre de personnes qui ont ajouté le plugin.
 
