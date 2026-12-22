@@ -6,7 +6,7 @@
 
 Tu dis à une IA ce que tu veux, et elle le construit. Mais qu'a-t-elle changé ? Est-ce que c'est sûr ? Peux-tu revenir en arrière ?
 
-**Ces neuf skills apprennent à ton IA à poser les bonnes questions, à expliquer ce qu'elle fait et à te prévenir avant tout ce qui est risqué.** Pas besoin de savoir coder. Tu continues à lui parler comme d'habitude.
+**Ces dix skills apprennent à ton IA à poser les bonnes questions, à expliquer ce qu'elle fait et à te prévenir avant tout ce qui est risqué.** Pas besoin de savoir coder. Tu continues à lui parler comme d'habitude.
 
 <p align="center">
   <img src="docs/images/before-after-fr.png" alt="Sans les skills, l'IA répond avec des mots techniques. Avec eux, elle dit ce qu'elle fait, quoi vérifier et ce qui est risqué." width="100%">
@@ -28,6 +28,7 @@ Tu dis à une IA ce que tu veux, et elle le construit. Mais qu'a-t-elle changé�
 |---|---|---|
 | Sauvegarder, et revenir en arrière si ça casse | [`save-point`](skills/save-point/SKILL.md) | « Reviens à quand ça marchait » |
 | Sortir d'un bug qui revient sans cesse | [`unstuck`](skills/unstuck/SKILL.md) | « Ça ne marche toujours pas ! » |
+| Être sûr que ça marche vraiment, pas seulement à l'écran | [`check-it-works`](skills/check-it-works/SKILL.md) | « Est-ce que je reçois vraiment les messages de mon formulaire ? » |
 | Savoir si tu peux mettre en ligne | [`ready-to-launch`](skills/ready-to-launch/SKILL.md) | « Est-ce que je peux partager mon app sans risque ? » |
 
 ### 🧹 J'ai déjà un projet
@@ -80,7 +81,7 @@ https://github.com/rayansekkatkr/plain-skills
 <details>
 <summary><b>Claude (application ou site web)</b></summary>
 
-1. Télécharge les skills que tu veux : [clear-request](downloads/clear-request.zip?raw=true) · [start-project](downloads/start-project.zip?raw=true) · [plain-steps](downloads/plain-steps.zip?raw=true) · [save-point](downloads/save-point.zip?raw=true) · [unstuck](downloads/unstuck.zip?raw=true) · [ready-to-launch](downloads/ready-to-launch.zip?raw=true) · [project-tour](downloads/project-tour.zip?raw=true) · [tidy-up](downloads/tidy-up.zip?raw=true) · [speed-up](downloads/speed-up.zip?raw=true)
+1. Télécharge les skills que tu veux : [clear-request](downloads/clear-request.zip?raw=true) · [start-project](downloads/start-project.zip?raw=true) · [plain-steps](downloads/plain-steps.zip?raw=true) · [save-point](downloads/save-point.zip?raw=true) · [unstuck](downloads/unstuck.zip?raw=true) · [check-it-works](downloads/check-it-works.zip?raw=true) · [ready-to-launch](downloads/ready-to-launch.zip?raw=true) · [project-tour](downloads/project-tour.zip?raw=true) · [tidy-up](downloads/tidy-up.zip?raw=true) · [speed-up](downloads/speed-up.zip?raw=true)
 2. Dans **Settings > Capabilities** (Paramètres), vérifie que l'exécution de code et la création de fichiers sont activées.
 3. Ouvre **Customize > Skills**, appuie sur **+**, puis **Create skill** et **Upload a skill**.
 4. Choisis le fichier téléchargé, sans l'ouvrir. Recommence pour chaque skill.
@@ -91,7 +92,7 @@ Le nom des menus peut changer un peu d'une version à l'autre.
 <details>
 <summary><b>Claude Code</b></summary>
 
-Colle ces deux lignes dans ton terminal. Tu obtiens les neuf skills :
+Colle ces deux lignes dans ton terminal. Tu obtiens les dix skills :
 
 ```bash
 claude plugin marketplace add rayansekkatkr/plain-skills
@@ -111,6 +112,10 @@ npx skills add rayansekkatkr/plain-skills
 
 Ensuite, parle à ton IA comme d'habitude. Elle choisit le bon skill toute seule. Tu peux aussi en nommer un : « utilise unstuck ».
 
+## Essaie : des formulaires qui mentent
+
+Une page peut dire « Merci ! » alors que le message est perdu. Le [site d'entraînement](demo/README.md#en-français) contient quatre écoles de musique avec le même formulaire. Tout a l'air normal. Sauras-tu, toi ou ton IA, trouver lesquelles reçoivent vraiment les demandes ?
+
 ## Questions
 
 **C'est gratuit ?** Oui. L'outil dans lequel tu les utilises peut avoir son propre prix.
@@ -121,7 +126,7 @@ Ensuite, parle à ton IA comme d'habitude. Elle choisit le bon skill toute seule
 
 **L'IA peut-elle encore se tromper ?** Oui. Un skill la guide, il ne la contrôle pas. Pour une app avec des paiements, des données de santé ou des enfants, fais aussi vérifier par un professionnel.
 
-**Pourquoi ces neuf-là ?** Ils viennent d'études sur ce qui bloque les débutants. [Voici le résumé](docs/why-these-skills.md) (en anglais).
+**Pourquoi ces dix-là ?** Ils viennent d'études sur ce qui bloque les débutants. [Voici le résumé](docs/why-these-skills.md) (en anglais).
 
 ## C'est une première version
 

@@ -57,6 +57,7 @@ Find out whether the database plan includes backups, how often, and for how long
 
 ## 6. When it breaks
 
+- Send a test request with a name nobody can confuse, like `TEST-4821`, then find it where it must arrive. "Thank you" on the screen proves nothing.
 - Turn off the network and submit the main form: does the person keep what they typed?
 - Open an address that does not exist.
 - Look for error pages that show code, file names or database details.

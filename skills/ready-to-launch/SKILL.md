@@ -22,7 +22,7 @@ Details and commands are in [checks.md](checks.md). The order matters: the first
 3. **What people type.** Does the server check it, or only the page?
 4. **Money.** Can a price be changed from the browser? Is there a limit on paid services, like AI?
 5. **Backups.** If the information disappears tonight, what is left tomorrow?
-6. **When it breaks.** What does the visitor see, and how does the owner find out?
+6. **When it breaks.** Does the main action really arrive, and not only say "Thank you"? When it fails, what does the visitor see, and how does the owner find out?
 7. **The basics.** Phone screen, broken links, page to contact someone, privacy page if personal data is collected.
 
 Try things for real whenever you can. Reading the code tells you what it should do. Two test accounts tell you what it does. Use only test accounts and only the person's own app.
