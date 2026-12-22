@@ -13,7 +13,7 @@ Ask, unless it is obvious: which page or which button, on a phone or a computer,
 
 ## 2. Measure before you touch anything
 
-- **A public page:** [PageSpeed Insights](https://pagespeed.web.dev), mobile tab. Keep the time of the main content (LCP). Under 2.5 seconds is good.
+- **A public page:** [PageSpeed Insights](https://pagespeed.web.dev), mobile tab. Keep the time of the main content (LCP). Under 2.5 seconds is good. It gives the page's address to Google: say so, wait for a yes, and never use it for a private or preview link.
 - **A click or a list:** the Network tab of the browser. Look for the longest line, and for the same request repeated many times.
 - **The server:** time each part of the slow request: the database, the outside services, the rest.
 

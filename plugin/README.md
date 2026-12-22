@@ -25,9 +25,20 @@ You keep talking to Claude as usual. It picks the right skill by itself.
 
 ## What it runs and what it sends
 
-This plugin holds only text instructions. It has no program, no server and no tracker, and it sends nothing anywhere.
+This plugin holds only text instructions. It has no program, no server and no tracker. I receive nothing from you.
+
+Following these instructions, Claude works in your project with the tools you gave it: it reads your files, and it can run commands like Git or your tests. Some steps use an outside service. Claude asks you before each one:
+
+| Skill | Service | What leaves | Why |
+|---|---|---|---|
+| `save-point` | GitHub | Your project's code, in a private repository | To keep a copy outside your computer |
+| `speed-up` | [PageSpeed Insights](https://pagespeed.web.dev), by Google | The address of a page that is already public | To measure its speed |
+| `check-it-works` | Your own site | A test message with your own email address | To see if it really arrives |
+| `ready-to-launch` | The host you chose | Your app | To put it online |
 
 Two skills can suggest a separate free tool: [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap) in `project-tour`, and [jscpd](https://www.npmjs.com/package/jscpd) or [knip](https://www.npmjs.com/package/knip) in `tidy-up`. They are not included. Claude asks you before downloading one.
+
+The details are in the [privacy page](PRIVACY.md).
 
 A skill guides Claude, it does not control it. For an app with payments, health data or children, ask a professional to check it too.
 

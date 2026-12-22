@@ -19,7 +19,7 @@ Like in a video game: save before the boss, and you can try again. Someone who k
 3. Run `git add -A`, then `git status --short`, and read the list. If a file looks like it holds passwords or keys, take it out before saving: a save point keeps things for good.
 4. Save: `git commit -m "Starting point"`.
 
-If the project has never been copied outside this computer, say so. A save point does not survive a stolen or broken computer. Offer a **private** GitHub repository.
+If the project has never been copied outside this computer, say so. A save point does not survive a stolen or broken computer. Offer a **private** GitHub repository. Say that it copies their code to GitHub, an outside service, and wait for a clear yes.
 
 ## When to save
 
