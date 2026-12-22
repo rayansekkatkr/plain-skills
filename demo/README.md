@@ -4,9 +4,9 @@
 
 Four music schools use the same form to book a trial lesson. All four say "Thank you! Your request has been sent." Some of them are lying.
 
-It is made to practise with [`check-it-works`](../skills/check-it-works/SKILL.md), alone or with your AI. Nothing leaves your computer, and there is nothing to install except [Node.js](https://nodejs.org).
+It is made to practise with [`check-it-works`](../plugin/skills/check-it-works/SKILL.md), alone or with your AI. Nothing leaves your computer, and there is nothing to install except [Node.js](https://nodejs.org).
 
-1. On the [project page](https://github.com/rayansekkatkr/plain-skills), press the green **Code** button, then **Download ZIP**. Open the file you get.
+1. On the [project page](https://github.com/rayansekkatkr/three-lights), press the green **Code** button, then **Download ZIP**. Open the file you get.
 2. Open a terminal in that folder and type:
 
 ```bash
@@ -35,9 +35,9 @@ School 2 is the hardest: the screen and the server both say yes. Without looking
 
 Quatre écoles de musique utilisent le même formulaire pour réserver un cours d'essai. Les quatre disent « Merci ! Ta demande est bien envoyée. » Certaines mentent.
 
-Ce site sert à s'entraîner avec [`check-it-works`](../skills/check-it-works/SKILL.md), seul ou avec ton IA. Rien ne sort de ton ordinateur, et il n'y a rien à installer à part [Node.js](https://nodejs.org).
+Ce site sert à s'entraîner avec [`check-it-works`](../plugin/skills/check-it-works/SKILL.md), seul ou avec ton IA. Rien ne sort de ton ordinateur, et il n'y a rien à installer à part [Node.js](https://nodejs.org).
 
-1. Sur la [page du projet](https://github.com/rayansekkatkr/plain-skills), appuie sur le bouton vert **Code**, puis **Download ZIP**. Ouvre le fichier obtenu.
+1. Sur la [page du projet](https://github.com/rayansekkatkr/three-lights), appuie sur le bouton vert **Code**, puis **Download ZIP**. Ouvre le fichier obtenu.
 2. Ouvre un terminal dans ce dossier et tape :
 
 ```bash

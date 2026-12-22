@@ -50,7 +50,8 @@ def build_zip(folder: Path) -> bytes:
     return data.getvalue()
 
 
-skills = sorted(p for p in (ROOT / "skills").iterdir() if p.is_dir())
+PLUGIN = ROOT / "plugin"
+skills = sorted(p for p in (PLUGIN / "skills").iterdir() if p.is_dir())
 only_check = "--check" in sys.argv
 if not only_check:
     (ROOT / "dist").mkdir(exist_ok=True)
@@ -63,7 +64,7 @@ for skill in skills:
 for readme in ("README.md", "README.fr.md"):
     page = (ROOT / readme).read_text(encoding="utf-8")
     for skill in skills:
-        for needed in (f"skills/{skill.name}/SKILL.md", f"releases/latest/download/{skill.name}.zip"):
+        for needed in (f"plugin/skills/{skill.name}/SKILL.md", f"releases/latest/download/{skill.name}.zip"):
             if needed not in page:
                 errors.append(f"{readme}: no link to {needed}")
 
@@ -73,6 +74,19 @@ for page in ROOT.rglob("*.md"):
             errors.append(f"{page.relative_to(ROOT)}: npx {launch} needs an exact version, or the plugin directory refuses it")
     if "node_modules" not in page.parts:
         check_links(page)
+
+# The plugin directory only takes text and images from a publisher who is not verified.
+for file in PLUGIN.rglob("*"):
+    if file.is_file():
+        name = file.relative_to(ROOT)
+        if file.suffix not in {".md", ".json", ".png"} and file.name != "LICENSE":
+            errors.append(f"{name}: the plugin directory refuses this kind of file, keep it outside plugin/")
+        if file.suffix == ".md":
+            text = file.read_text(encoding="utf-8")
+            if re.search(r"\b(npx|npm install|pip install|bunx|uvx) ", text):
+                errors.append(f"{name}: link to the tool's page instead of an install command")
+            if re.search(r"(?<![`\w/.])@\w", text):
+                errors.append(f"{name}: put a backtick before each @")
 
 if errors:
     sys.exit("\n".join(errors))

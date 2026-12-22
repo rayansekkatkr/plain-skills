@@ -58,8 +58,4 @@ The owner does not write code. Explain each step in plain words and say how to c
 - deleting information, going live, spending money, or sending messages to real people
 ```
 
-For Claude Code, also create a `CLAUDE.md` with this single line, so both files stay the same:
-
-```markdown
-@AGENTS.md
-```
+For Claude Code, also create a `CLAUDE.md` whose only line is `@AGENTS.md`. It makes Claude Code read the same file, so there is only one to keep up to date.
