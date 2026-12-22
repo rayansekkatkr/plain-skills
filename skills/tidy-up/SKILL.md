@@ -38,8 +38,8 @@ git log --since="3 months ago" --name-only --format= | grep -v '^$' | sort | uni
 For a JavaScript or TypeScript project, these two tools give leads. They download from npm, so say it first:
 
 ```bash
-npx -y jscpd .    # repeated code
-npx -y knip       # files and packages that seem unused
+npx -y jscpd@5.4.4 .    # repeated code
+npx -y knip@6.57.0      # files and packages that seem unused
 ```
 
 "Seems unused" is not "unused": a test file, or a page loaded in an unusual way, can appear in the list. Check before you remove.
