@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/images/banner.png" alt="plain skills: AI skills for people who don't code" width="100%">
-</p>
+![plain skills: AI skills for people who don't code](docs/images/banner.png)
 
 <p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
@@ -8,9 +6,7 @@ You tell an AI what you want, and it builds it. But what did it change? Is it sa
 
 **These ten skills teach your AI to ask the right questions, explain what it does, and warn you before anything risky.** You do not need to know how to code. You keep talking to your AI as usual.
 
-<p align="center">
-  <img src="docs/images/before-after.png" alt="Without the skills, the AI answers with technical words. With them, it says what it does, what to check and what is risky." width="100%">
-</p>
+![Without the skills, the AI answers with technical words. With them, it says what it does, what to check and what is risky.](docs/images/before-after.png)
 
 ## Pick what you need
 
@@ -81,7 +77,7 @@ https://github.com/rayansekkatkr/plain-skills
 <details>
 <summary><b>Claude (app or website)</b></summary>
 
-1. Download the skills you want: [clear-request](downloads/clear-request.zip?raw=true) · [start-project](downloads/start-project.zip?raw=true) · [plain-steps](downloads/plain-steps.zip?raw=true) · [save-point](downloads/save-point.zip?raw=true) · [unstuck](downloads/unstuck.zip?raw=true) · [check-it-works](downloads/check-it-works.zip?raw=true) · [ready-to-launch](downloads/ready-to-launch.zip?raw=true) · [project-tour](downloads/project-tour.zip?raw=true) · [tidy-up](downloads/tidy-up.zip?raw=true) · [speed-up](downloads/speed-up.zip?raw=true)
+1. Download the skills you want: [clear-request](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/clear-request.zip) · [start-project](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/start-project.zip) · [plain-steps](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/plain-steps.zip) · [save-point](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/save-point.zip) · [unstuck](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/unstuck.zip) · [check-it-works](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/check-it-works.zip) · [ready-to-launch](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/ready-to-launch.zip) · [project-tour](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/project-tour.zip) · [tidy-up](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/tidy-up.zip) · [speed-up](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/speed-up.zip)
 2. In **Settings > Capabilities**, check that code execution and file creation is on.
 3. Open **Customize > Skills**, press **+**, then **Create skill** and **Upload a skill**.
 4. Choose the file you downloaded, without opening it. Do it once for each skill.
@@ -106,7 +102,7 @@ claude plugin install plain-skills@plain-skills
 With [Node.js](https://nodejs.org) installed, paste this in your terminal and follow the questions:
 
 ```bash
-npx skills add rayansekkatkr/plain-skills
+npx skills@1.12.2 add rayansekkatkr/plain-skills
 ```
 </details>
 
@@ -120,7 +116,9 @@ A page can say "Thank you!" when the message is lost. The [practice site](demo/R
 
 **Is it free?** Yes. The tool you use them in may have its own price.
 
-**Do the skills send my project somewhere?** No. They are text files with no program inside. `tidy-up` and `project-tour` can suggest small tools to download, and your AI tells you before it uses one.
+**Do the skills send my project somewhere?** No. They are text files with no program inside. `project-tour` can suggest [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap), and `tidy-up` can suggest [jscpd](https://www.npmjs.com/package/jscpd) and [knip](https://www.npmjs.com/package/knip). These free tools are downloaded from npm and read your project on your own computer. Your AI tells you before it uses one.
+
+**Do you know who uses them?** No. There is no tracker in the skills. I only see totals, like how many times a file was downloaded from GitHub or how many people added the plugin.
 
 **In which language?** The AI answers in yours. The skills themselves are written in English.
 

@@ -1,6 +1,7 @@
 {
   "name": "plain-skills",
-  "version": "0.2.0",
+  "displayName": "Plain Skills",
+  "version": "0.3.0",
   "description": "Ten skills that teach an AI to ask, explain and warn, for people who don't code.",
   "author": { "name": "Rayan Sekkat", "url": "https://github.com/rayansekkatkr" },
   "homepage": "https://github.com/rayansekkatkr/plain-skills",

@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/images/banner-fr.png" alt="plain skills : des skills IA pour ceux qui ne codent pas" width="100%">
-</p>
+![plain skills : des skills IA pour ceux qui ne codent pas](docs/images/banner-fr.png)
 
 <p align="center"><a href="README.md">English</a> · <b>Français</b></p>
 
@@ -8,9 +6,7 @@ Tu dis à une IA ce que tu veux, et elle le construit. Mais qu'a-t-elle changé�
 
 **Ces dix skills apprennent à ton IA à poser les bonnes questions, à expliquer ce qu'elle fait et à te prévenir avant tout ce qui est risqué.** Pas besoin de savoir coder. Tu continues à lui parler comme d'habitude.
 
-<p align="center">
-  <img src="docs/images/before-after-fr.png" alt="Sans les skills, l'IA répond avec des mots techniques. Avec eux, elle dit ce qu'elle fait, quoi vérifier et ce qui est risqué." width="100%">
-</p>
+![Sans les skills, l'IA répond avec des mots techniques. Avec eux, elle dit ce qu'elle fait, quoi vérifier et ce qui est risqué.](docs/images/before-after-fr.png)
 
 ## Choisis ce qu'il te faut
 
@@ -81,7 +77,7 @@ https://github.com/rayansekkatkr/plain-skills
 <details>
 <summary><b>Claude (application ou site web)</b></summary>
 
-1. Télécharge les skills que tu veux : [clear-request](downloads/clear-request.zip?raw=true) · [start-project](downloads/start-project.zip?raw=true) · [plain-steps](downloads/plain-steps.zip?raw=true) · [save-point](downloads/save-point.zip?raw=true) · [unstuck](downloads/unstuck.zip?raw=true) · [check-it-works](downloads/check-it-works.zip?raw=true) · [ready-to-launch](downloads/ready-to-launch.zip?raw=true) · [project-tour](downloads/project-tour.zip?raw=true) · [tidy-up](downloads/tidy-up.zip?raw=true) · [speed-up](downloads/speed-up.zip?raw=true)
+1. Télécharge les skills que tu veux : [clear-request](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/clear-request.zip) · [start-project](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/start-project.zip) · [plain-steps](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/plain-steps.zip) · [save-point](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/save-point.zip) · [unstuck](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/unstuck.zip) · [check-it-works](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/check-it-works.zip) · [ready-to-launch](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/ready-to-launch.zip) · [project-tour](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/project-tour.zip) · [tidy-up](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/tidy-up.zip) · [speed-up](https://github.com/rayansekkatkr/plain-skills/releases/latest/download/speed-up.zip)
 2. Dans **Settings > Capabilities** (Paramètres), vérifie que l'exécution de code et la création de fichiers sont activées.
 3. Ouvre **Customize > Skills**, appuie sur **+**, puis **Create skill** et **Upload a skill**.
 4. Choisis le fichier téléchargé, sans l'ouvrir. Recommence pour chaque skill.
@@ -106,7 +102,7 @@ claude plugin install plain-skills@plain-skills
 Avec [Node.js](https://nodejs.org) installé, colle ceci dans ton terminal et réponds aux questions :
 
 ```bash
-npx skills add rayansekkatkr/plain-skills
+npx skills@1.12.2 add rayansekkatkr/plain-skills
 ```
 </details>
 
@@ -120,7 +116,9 @@ Une page peut dire « Merci ! » alors que le message est perdu. Le [site d'e
 
 **C'est gratuit ?** Oui. L'outil dans lequel tu les utilises peut avoir son propre prix.
 
-**Est-ce que les skills envoient mon projet quelque part ?** Non. Ce sont des fichiers de texte, sans programme à l'intérieur. `tidy-up` et `project-tour` peuvent proposer de petits outils à télécharger, et ton IA te prévient avant de s'en servir.
+**Est-ce que les skills envoient mon projet quelque part ?** Non. Ce sont des fichiers de texte, sans programme à l'intérieur. `project-tour` peut proposer [wiredmap](https://www.npmjs.com/package/@rayansekkat/wiredmap), et `tidy-up` peut proposer [jscpd](https://www.npmjs.com/package/jscpd) et [knip](https://www.npmjs.com/package/knip). Ces outils gratuits se téléchargent depuis npm et lisent ton projet sur ton propre ordinateur. Ton IA te prévient avant de s'en servir.
+
+**Est-ce que tu sais qui les utilise ?** Non. Il n'y a aucun traqueur dans les skills. Je vois seulement des totaux, comme le nombre de fois où un fichier a été téléchargé sur GitHub ou le nombre de personnes qui ont ajouté le plugin.
 
 **Dans quelle langue ?** L'IA te répond dans la tienne. Les skills eux-mêmes sont écrits en anglais.
 

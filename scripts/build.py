@@ -1,7 +1,7 @@
-"""Checks every skill, then builds downloads/<skill>.zip.
+"""Checks every skill, then builds dist/<skill>.zip, the files attached to each release.
 
   python3 scripts/build.py          check, then write the zips
-  python3 scripts/build.py --check  check only, and fail if a zip is out of date
+  python3 scripts/build.py --check  check only
 """
 import io
 import re
@@ -52,22 +52,25 @@ def build_zip(folder: Path) -> bytes:
 
 skills = sorted(p for p in (ROOT / "skills").iterdir() if p.is_dir())
 only_check = "--check" in sys.argv
-(ROOT / "downloads").mkdir(exist_ok=True)
+if not only_check:
+    (ROOT / "dist").mkdir(exist_ok=True)
 
 for skill in skills:
     check_skill(skill)
-    target = ROOT / "downloads" / f"{skill.name}.zip"
-    content = build_zip(skill)
     if not only_check:
-        target.write_bytes(content)
-    elif not target.exists() or target.read_bytes() != content:
-        errors.append(f"downloads/{skill.name}.zip is out of date, run: python3 scripts/build.py")
+        (ROOT / "dist" / f"{skill.name}.zip").write_bytes(build_zip(skill))
 
 for readme in ("README.md", "README.fr.md"):
     page = (ROOT / readme).read_text(encoding="utf-8")
-    errors += [f"{readme}: {s.name} is missing" for s in skills if f"skills/{s.name}/SKILL.md" not in page]
+    for skill in skills:
+        for needed in (f"skills/{skill.name}/SKILL.md", f"releases/latest/download/{skill.name}.zip"):
+            if needed not in page:
+                errors.append(f"{readme}: no link to {needed}")
 
 for page in ROOT.rglob("*.md"):
+    for launch in re.findall(r"\bnpx (?:-y )?(\S+)", page.read_text(encoding="utf-8")):
+        if not re.search(r".@\d+\.\d+\.\d+$", launch):
+            errors.append(f"{page.relative_to(ROOT)}: npx {launch} needs an exact version, or the plugin directory refuses it")
     if "node_modules" not in page.parts:
         check_links(page)
 
