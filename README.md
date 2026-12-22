@@ -6,7 +6,7 @@
 
 You tell an AI what you want, and it builds it. But what did it change? Is it safe? Can you go back?
 
-**These nine skills teach your AI to ask the right questions, explain what it does, and warn you before anything risky.** You do not need to know how to code. You keep talking to your AI as usual.
+**These ten skills teach your AI to ask the right questions, explain what it does, and warn you before anything risky.** You do not need to know how to code. You keep talking to your AI as usual.
 
 <p align="center">
   <img src="docs/images/before-after.png" alt="Without the skills, the AI answers with technical words. With them, it says what it does, what to check and what is risky." width="100%">
@@ -28,6 +28,7 @@ You tell an AI what you want, and it builds it. But what did it change? Is it sa
 |---|---|---|
 | Save, and go back if it breaks | [`save-point`](skills/save-point/SKILL.md) | "Go back to when it worked" |
 | Get out of a bug that keeps coming back | [`unstuck`](skills/unstuck/SKILL.md) | "It still doesn't work!" |
+| Be sure it really works, not only on the screen | [`check-it-works`](skills/check-it-works/SKILL.md) | "Do I really receive the messages from my form?" |
 | Know if you can put it online | [`ready-to-launch`](skills/ready-to-launch/SKILL.md) | "Is my app safe to share?" |
 
 ### 🧹 I already have a project
@@ -80,7 +81,7 @@ https://github.com/rayansekkatkr/plain-skills
 <details>
 <summary><b>Claude (app or website)</b></summary>
 
-1. Download the skills you want: [clear-request](downloads/clear-request.zip?raw=true) · [start-project](downloads/start-project.zip?raw=true) · [plain-steps](downloads/plain-steps.zip?raw=true) · [save-point](downloads/save-point.zip?raw=true) · [unstuck](downloads/unstuck.zip?raw=true) · [ready-to-launch](downloads/ready-to-launch.zip?raw=true) · [project-tour](downloads/project-tour.zip?raw=true) · [tidy-up](downloads/tidy-up.zip?raw=true) · [speed-up](downloads/speed-up.zip?raw=true)
+1. Download the skills you want: [clear-request](downloads/clear-request.zip?raw=true) · [start-project](downloads/start-project.zip?raw=true) · [plain-steps](downloads/plain-steps.zip?raw=true) · [save-point](downloads/save-point.zip?raw=true) · [unstuck](downloads/unstuck.zip?raw=true) · [check-it-works](downloads/check-it-works.zip?raw=true) · [ready-to-launch](downloads/ready-to-launch.zip?raw=true) · [project-tour](downloads/project-tour.zip?raw=true) · [tidy-up](downloads/tidy-up.zip?raw=true) · [speed-up](downloads/speed-up.zip?raw=true)
 2. In **Settings > Capabilities**, check that code execution and file creation is on.
 3. Open **Customize > Skills**, press **+**, then **Create skill** and **Upload a skill**.
 4. Choose the file you downloaded, without opening it. Do it once for each skill.
@@ -91,7 +92,7 @@ The names of the menus can change a little from one version to the next.
 <details>
 <summary><b>Claude Code</b></summary>
 
-Paste these two lines in your terminal. You get all nine skills:
+Paste these two lines in your terminal. You get all ten skills:
 
 ```bash
 claude plugin marketplace add rayansekkatkr/plain-skills
@@ -111,6 +112,10 @@ npx skills add rayansekkatkr/plain-skills
 
 Then talk to your AI as usual. It picks the right skill by itself. You can also name one: "use unstuck".
 
+## Try it: some of these forms are lying
+
+A page can say "Thank you!" when the message is lost. The [practice site](demo/README.md) has four music schools with the same form. They all look fine. Can you, or your AI, find which ones really receive the requests?
+
 ## Questions
 
 **Is it free?** Yes. The tool you use them in may have its own price.
@@ -121,7 +126,7 @@ Then talk to your AI as usual. It picks the right skill by itself. You can also 
 
 **Can the AI still make mistakes?** Yes. A skill guides it, it does not control it. For an app with payments, health data or children, ask a professional to check it too.
 
-**Why these nine?** They come from studies of what beginners struggle with. [Here is the summary](docs/why-these-skills.md).
+**Why these ten?** They come from studies of what beginners struggle with. [Here is the summary](docs/why-these-skills.md).
 
 ## This is a first version
 
